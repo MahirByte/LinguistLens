@@ -1,0 +1,5 @@
+{
+  "name": "LinguistLens: Visual Translator",
+  "description": "Translate text within images and logos while preserving original artistic style and graphics using Gemini AI.",
+  "requestFramePermissions": []
+}
